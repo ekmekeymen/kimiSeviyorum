@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+        <title>Kimi Seviyorum?</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="text">
+            <h2>Sence En Çok Kimi Seviyorum?</h2>
+
+        <div class="button">
+            <button id="tiklaBtn" onclick="tiklaButon()">Kimi?</button>
+        </div>
+        </div>
+        <script>
+            const tikla = document.getElementById("tiklaBtn");
+         function tiklaButon() {
+                document.body.innerHTML = "";
+
+                
+                
+                const tikla = document.createElement("h1");
+                tikla.textContent = "😂😂😂😂😂 Sanane 😂😂😂😂😂"
+                
+                tikla.style.justifyContent = "center";
+                tikla.style.alignItems = "center";
+                tikla.style.margin = "0";
+                tikla.style.display = "flex";
+                tikla.style.height = "100vh";
+                tikla.fontFamily = "'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif";
+                tikla.style.color = "azure"
+
+                document.body.appendChild(tikla);
+
+                 confetti({
+                         particleCount: 200,
+                             spread: 120,
+                                origin: { y: 0.6 }
+                            });
+                            const btn = document.getElementById("tiklaBtn");
+                            const sound = document.getElementById("mysound");
+             
+                            btn.addEventListener("click", () => {
+                             sound.play();
+                            });
+         }
+        </script>
+    </body>
+</html>
